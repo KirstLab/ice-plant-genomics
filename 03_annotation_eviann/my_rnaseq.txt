@@ -1,0 +1,91 @@
+/orange/kirst/noeperron/IcePlantGenomeSRA_RawData/m64219e_220601_172629.IsoSeq_hifi_reads.fastq.gz isoseq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/10_D21_12PM_S1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/10_D21_12PM_S1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/11_D21_12PM_S2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/11_D21_12PM_S2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/12_D21_12PM_S3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/12_D21_12PM_S3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/13_D21_8PM_C1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/13_D21_8PM_C1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/14_D21_8PM_C2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/14_D21_8PM_C2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/15_D21_8PM_C3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/15_D21_8PM_C3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/16_D21_8PM_S1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/16_D21_8PM_S1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/17_D21_8PM_S2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/17_D21_8PM_S2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/18_D21_8PM_S3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/18_D21_8PM_S3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/19_D21_0AM_C1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/19_D21_0AM_C1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/1_D21_8AM_C1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/1_D21_8AM_C1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/20_D21_0AM_C2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/20_D21_0AM_C2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/21_D21_0AM_C3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/21_D21_0AM_C3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/22_D21_0AM_S1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/22_D21_0AM_S1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/23_D21_0AM_S2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/23_D21_0AM_S2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/24_D21_0AM_S3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/24_D21_0AM_S3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/25_D21_4PM_C1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/25_D21_4PM_C1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/26_D21_4PM_C2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/26_D21_4PM_C2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/27_D21_4PM_C3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/27_D21_4PM_C3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/28_D21_4PM_S1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/28_D21_4PM_S1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/29_D21_4PM_S2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/29_D21_4PM_S2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/2_D21_8AM_C2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/2_D21_8AM_C2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/30_D21_4PM_S3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/30_D21_4PM_S3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/31_D21_4AM_C1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/31_D21_4AM_C1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/32_D21_4AM_C2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/32_D21_4AM_C2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/33_D21_4AM_C3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/33_D21_4AM_C3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/34_D21_4AM_S1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/34_D21_4AM_S1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/35_D21_4AM_S2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/35_D21_4AM_S2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/36_D21_4AM_S3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/36_D21_4AM_S3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/3_D21_8AM_C3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/3_D21_8AM_C3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/4_D21_8AM_S1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/4_D21_8AM_S1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/5_D21_8AM_S2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/5_D21_8AM_S2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/6_D21_8AM_S3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/6_D21_8AM_S3_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/7_D21_12PM_C1_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/7_D21_12PM_C1_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/8_D21_12PM_C2_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/8_D21_12PM_C2_R2.fastq.gz fastq
+/orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/9_D21_12PM_C3_R1.fastq.gz /orange/kirst/noeperron/IcePlantSRA_BulkData_Day21/9_D21_12PM_C3_R2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/DRR018522_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/DRR018522_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/DRR018523_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/DRR018523_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/DRR018524_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/DRR018524_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/DRR018525_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/DRR018525_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015089.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015092.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015095.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015101.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015104.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015107.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015110.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015116.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015122.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015128.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015131.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015137.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015146.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015149.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015152.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015158.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015161.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015164.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015167.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015173.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015179.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015185.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015188.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1015194.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1258761.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1258762.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698127_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698127_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698130_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698130_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698131_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698131_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698133_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698133_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698238_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698238_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698239_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698239_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698355_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1698355_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1701857_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1701857_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1794795.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1794796.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1795005.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR1795006.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR29001098_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR29001098_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR29001099_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR29001099_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR29001100_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR29001100_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR29001101_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR29001101_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR30659043_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR30659043_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR30659044_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR30659044_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187366_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187366_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187367_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187367_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187368_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187368_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187369_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187369_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187370_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187370_2.fastq.gz fastq
+/orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187371_1.fastq.gz /orange/kirst/share/Ice_plant_RNAseq_from_NCBI/fastq/SRR35187371_2.fastq.gz fastq

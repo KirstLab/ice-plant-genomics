@@ -1,0 +1,48 @@
+label,symbol,pathway,LOC_id,Mcr_id,class_code,source,note
+PPC1,PPC1,CAM,LOC_00018290,Mcr_004318,j,2024 Fig2/3; Noe GENIE3 targets,v2 Note: PPCA/Ppc1 (M. crystallinum)
+PPCK1 (Mcr_009573),PPCK1,CAM,LOC_00016861,Mcr_009573,=,2024 Fig2/3; 2025 PPCK1.1/1.2,one of the two PPCK1 copies in Noe's maSigPro x hdWGCNA list
+PPCK1 (Mcr_009574),PPCK1,CAM,LOC_00016862,Mcr_009574,=,2024 Fig2/3; 2025 PPCK1.1/1.2,one of the two PPCK1 copies in Noe's maSigPro x hdWGCNA list
+PPCK1 (Mcr_010293),PPCK1,CAM,LOC_00013853,Mcr_010293,=,Noe GENIE3 targets,third PPCK1-like copy
+MDH2 (cytosolic MDH),MDH2,CAM,LOC_00013848,Mcr_010288,j,2024 Fig2/3; Noe GENIE3 targets,paper calls it MDH2; MAKER2/v2 Note: MDH cytoplasmic (M. crystallinum)
+NADP-MDH,MDH1,CAM,LOC_00018728,Mcr_014750,j,Noe GENIE3 targets,chloroplastic NADP-MDH (M. crystallinum)
+MOD1 (NADP-ME),MOD1,CAM,LOC_00007652,Mcr_005988,j,2024 Fig2/3,cytosolic NADP-malic enzyme (M. crystallinum)
+MODA (chl. NADP-ME),MODA,CAM,LOC_00018074,Mcr_004100,=,Noe GENIE3 targets,chloroplastic NADP-malic enzyme
+PPDK,PPDK,CAM,LOC_00003641,Mcr_018852,j,2024 Fig2/3,v2 Note: PPD (M. crystallinum)
+PPDK-RP1,RP1,CAM,LOC_00012493,Mcr_012361,j,Noe GENIE3 targets,PPDK regulatory protein
+TDT,TDT,CAM,LOC_00012333,Mcr_012191,=,2024 Fig2A/3C,tonoplast dicarboxylate transporter
+ALMT9 (Mcr_006714),ALMT9,CAM,LOC_00004096,Mcr_006714,=,2024 Fig2A,
+ALMT9 (Mcr_015224),ALMT9,CAM,LOC_00014148,Mcr_015224,=,2024 Fig2A,
+BCA2 (beta-CA),BCA2,CAM,LOC_00002847,Mcr_004907,j,2024 Fig2A,beta carbonic anhydrase 2
+FBA5,FBA5,Carbon metabolism,LOC_00010662,Mcr_019418,j,2024 Fig3C,
+PGH1 (enolase),PGH1,Carbon metabolism,LOC_00011654,Mcr_012955,=,2024 Fig3C,
+PGK (cytosolic),PGK,Carbon metabolism,LOC_00012251,Mcr_016275,=,2024 Fig3C,paper does not say which PGK; all three kept
+PGK (chloroplastic),PGK,Carbon metabolism,LOC_00008274,Mcr_019268,=,2024 Fig3C,paper does not say which PGK; all three kept
+PGK3,PGK,Carbon metabolism,LOC_00008271,Mcr_019265,j,2024 Fig3C,paper does not say which PGK; all three kept
+RBCS2,RBCS2,Carbon metabolism,LOC_00006031,Mcr_001894,=,2024 Fig3C,
+CP12-1,CP12-1,Carbon metabolism,LOC_00001659,Mcr_011417,k,2024 Fig3C,
+GAPC (Mcr_015201),GAPC,Carbon metabolism,LOC_00014125,Mcr_015201,=,2024 Fig3C,
+GAPC (Mcr_004749),GAPC,Carbon metabolism,LOC_00002686,Mcr_004749,=,2024 Fig3C,
+LHY,LHY,Clock,LOC_00015597,Mcr_001290,j,2024 (Mcr ID given in paper),
+UVR8,UVR8,Clock,LOC_00007622,Mcr_005963,j,2024 Fig3D; 2025 PPCK1 network,other v2 'UVR8' hits are RCC1-domain proteins and are excluded
+PRR9 (Mcr_001298),PRR9,Clock,LOC_00015605,Mcr_001298,j,2024 Fig3D,v2 Note: PRR95
+PRR9 (Mcr_012517),PRR9,Clock,LOC_00012664,Mcr_012517,=,2024 Fig3D,v2 Note: APRR9
+PRR5,PRR5,Clock,LOC_00019970,Mcr_013586,=,added (core clock),
+PRR2,PRR2,Clock,LOC_00004635,Mcr_007248,=,2024 Fig4B/5,
+TOC1,TOC1,Clock,LOC_00002264,Mcr_012028,j,2024 (Mcr ID given in paper),APRR1
+GI,GI,Clock,LOC_00014453,Mcr_000194,=,added (core clock),
+LNK1,LNK1,Clock,LOC_00017133,Mcr_003211,j,2024 Fig3D/4B,
+LNK2,LNK2,Clock,LOC_00007109,Mcr_002938,j,2024 Fig3D/4B,
+RVE1,RVE1,Clock,LOC_00016943,Mcr_009654,=,2024 Fig3D,
+RVE8,RVE8,Clock,LOC_00000831,Mcr_018233,j,2024 Fig4B/5,
+HY5,HY5,Clock,LOC_00003218,Mcr_005278,=,2024 Fig3D,
+ZTL,ZTL,Clock,LOC_00020634,Mcr_008190,=,2024 Fig3D,ADO1
+ELF3,ELF3,Clock,LOC_00007682,Mcr_006011,=,2024 Fig5,
+ELF4,ELF4,Clock,LOC_00006803,Mcr_002654,k,2024 (Mcr ID given in paper),
+LUX (Mcr_014497),LUX,Clock,LOC_00000582,Mcr_014497,j,2024 (Mcr ID given in paper),
+LUX (Mcr_001773),LUX,Clock,LOC_00005901,Mcr_001773,o,MAKER2 name only,class o = generic overlap; weaker match
+BBX25,BBX25,Clock,LOC_00013620,Mcr_010061,=,2024 Fig4B/5,
+LEA5,LEA5,Clock,LOC_00009777,Mcr_018008,=,2024 (Mcr ID given in paper),night/evening marker of 2024 cluster 15
+AFP2,AFP2,PPCK1 network,LOC_00003176,Mcr_005239,j,2025 PPCK1 network,v2 Note says AFP1 (Ninja family); MAKER2 Note says AFP2
+CIPK11,CIPK11,PPCK1 network,LOC_00001393,Mcr_017531,k,2025 PPCK1 network; Noe maSigPro x hdWGCNA,
+IQD23,IQD23,PPCK1 network,LOC_00019634,Mcr_013272,=,2025 PPCK1 network,
+CIPK1,CIPK1,PPCK1 network,LOC_00013399,Mcr_009840,j,Noe maSigPro x hdWGCNA,
