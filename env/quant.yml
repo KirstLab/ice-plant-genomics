@@ -1,0 +1,9 @@
+name: cam-quant
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - trim-galore=2.1.0
+  - salmon=1.10.3
+  - pigz
+  - curl

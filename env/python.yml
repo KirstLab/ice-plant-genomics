@@ -1,0 +1,13 @@
+name: cam-py
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas=2.3.3
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - statsmodels=0.15.0
+  - astropy=8.0.2
+  - matplotlib-base=3.11.2
+  - pillow=13.0.0

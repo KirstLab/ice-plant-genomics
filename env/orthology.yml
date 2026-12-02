@@ -1,0 +1,18 @@
+name: cam-orthology
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas=3.1.0
+  - numpy=2.4.6
+  - biopython=1.88
+  - gffread=0.12.9
+  - orthofinder=3.1.5
+  - diamond=2.2.8
+  - famsa=2.4.1
+  - fasttree=2.2.0
+  - mcl=22.282
+  - blast=2.17.0
+  - miniprot=0.18
+  - curl
